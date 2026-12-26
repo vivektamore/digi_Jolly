@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media (prefers-reduced-motion: reduce) {
+  .app-card-shell,
+  .launch-arrow {
+    transition: none !important;
+    transform: none !important;
+  }
+}
